@@ -1,0 +1,17 @@
+<object-stream>
+  <list>
+    <models.GasPlanet>
+      <id>1000</id>
+      <name>Gas</name>
+      <mass>32143.0</mass>
+      <diameter>2145.0</diameter>
+      <energySource>Nuclear Fusion</energySource>
+      <averageTemperature>0.0</averageTemperature>
+      <surfaceType></surfaceType>
+      <hasLiquidWater>false</hasLiquidWater>
+      <gasComposition></gasComposition>
+      <radiationLevel>4.1326561E8</radiationLevel>
+      <coreComposition></coreComposition>
+    </models.GasPlanet>
+  </list>
+</object-stream>

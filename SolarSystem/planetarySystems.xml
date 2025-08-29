@@ -1,0 +1,12 @@
+<object-stream>
+  <list>
+    <models.PlanetarySystem>
+      <systemName>Mars</systemName>
+      <orbittingStarName>twey</orbittingStarName>
+    </models.PlanetarySystem>
+    <models.PlanetarySystem>
+      <systemName>Earth</systemName>
+      <orbittingStarName>pot</orbittingStarName>
+    </models.PlanetarySystem>
+  </list>
+</object-stream>
